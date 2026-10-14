@@ -46,7 +46,7 @@ Coops@github:~$ ./welcome.sh
 ```
 dcooper94@github
 -------------------------
-🏫 GRC | Cyber Security | SecOps 
+🏫 Ethical Hacking | Cyber Security | SecOps | Pentester
 🔎 Main interests in Red Teaming, Blue Teaming & Cybersec
 🔭 Working with multiple clients assisting with E8 uplifts, security analysis.
 🌱 Learning about Penetration testing, Ethical Hacking and high level coding
