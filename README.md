@@ -34,10 +34,10 @@
 </picture>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/cron-narrow.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/cron-wide.png">
-  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/cron-narrow.gif">
-  <img width="100%" src="./assets/cron-wide.gif" alt="The crontab command is typed, then a simulated terminal dashboard animates">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/cron-trace-narrow.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/cron-trace-wide.png">
+  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/cron-trace-narrow.gif">
+  <img width="100%" src="./assets/cron-trace-wide.gif" alt="Cron terminal replay showing recorded file inspection, a hex dump, a SHA-256 checksum, and GitHub HTTPS response headers">
 </picture>
 
 <details>
