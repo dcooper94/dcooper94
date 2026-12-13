@@ -1,31 +1,43 @@
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/welcome-narrow.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/welcome-wide.png">
   <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/welcome-narrow.gif">
   <img width="100%" src="./assets/welcome-wide.gif" alt="The welcome command reveals terminal artwork">
 </picture>
 
 <picture>
-  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/about-narrow.png">
-  <img width="100%" src="./assets/about-wide.png" alt="About: ethical hacking, security operations, and red and blue teaming">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/about-narrow.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/about-wide.png">
+  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/about-narrow.gif">
+  <img width="100%" src="./assets/about-wide.gif" alt="About: ethical hacking, security operations, and red and blue teaming">
 </picture>
 
 <picture>
-  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/work-narrow.png">
-  <img width="100%" src="./assets/work-wide.png" alt="Work and learning: client security analysis, E8 uplifts, penetration testing, and coding">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/work-narrow.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/work-wide.png">
+  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/work-narrow.gif">
+  <img width="100%" src="./assets/work-wide.gif" alt="Work and learning: client security analysis, E8 uplifts, penetration testing, and coding">
 </picture>
 
 <picture>
-  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/toolkit-narrow.png">
-  <img width="100%" src="./assets/toolkit-wide.png" alt="Toolkit: Python, PowerShell, Java, CTF competitions, and sysadmin tasks">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/toolkit-narrow.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/toolkit-wide.png">
+  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/toolkit-narrow.gif">
+  <img width="100%" src="./assets/toolkit-wide.gif" alt="Toolkit: Python, PowerShell, Java, CTF competitions, and sysadmin tasks">
 </picture>
 
 <picture>
-  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/interests-narrow.png">
-  <img width="100%" src="./assets/interests-wide.png" alt="Interests: network security, threat hunting, DevSecOps, home labs, and music">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/interests-narrow.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/interests-wide.png">
+  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/interests-narrow.gif">
+  <img width="100%" src="./assets/interests-wide.gif" alt="Interests: network security, threat hunting, DevSecOps, home labs, and music">
 </picture>
 
 <picture>
-  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/session-narrow.gif">
-  <img width="100%" src="./assets/session-wide.gif" alt="ASCII smoke drifts above a skull-marked barrel in a terminal">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/cron-narrow.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/cron-wide.png">
+  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/cron-narrow.gif">
+  <img width="100%" src="./assets/cron-wide.gif" alt="The crontab command is typed, then a simulated terminal dashboard animates">
 </picture>
 
 <details>
