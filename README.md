@@ -34,10 +34,10 @@
 </picture>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/audit-narrow.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/audit-wide.png">
-  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/audit-narrow.gif">
-  <img width="100%" src="./assets/audit-wide.gif" alt="Cron terminal replay showing a redacted test-token finding, a no-new-privileges check, and Git file permissions">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/session-replay-narrow.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/session-replay-wide.png">
+  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/session-replay-narrow.gif">
+  <img width="100%" src="./assets/session-replay-wide.gif" alt="Fictional terminal replay: the crontab prompt reveals a relay session, masked artifacts, and a sandbox identity">
 </picture>
 
 <details>
