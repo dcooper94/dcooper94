@@ -1,24 +1,18 @@
-![Coops types ./welcome.sh, revealing “Welcome to my personal github page!” and Braille artwork](assets/welcome.gif)
+![Coops’ terminal profile cycles through a welcome, cybersecurity work, learning, tools, interests, and an ASCII smoke animation](assets/profile.gif)
 
-```
-dcooper94@github
--------------------------
-🏫 Ethical Hacking | Cyber Security | SecOps | Pentester
-🔎 Main interests in Red Teaming, Blue Teaming & Cybersec
-🔭 Working with multiple clients assisting with E8 uplifts, security analysis.
-🌱 Learning about Penetration testing, Ethical Hacking and high level coding
-🌟 Main languages: Python, Powershell, Java
-🏴‍☠️ Currently involved in CTF competitions and sysadmin tasks
-🚩 Interested in network security, Threat hunting, DevSecOps, HomeLabbing
-🎵 Hiphop, Rap, Dance, Trap, Drum&Bass, House
-```
+<details>
+<summary>Read my profile as text</summary>
 
+- 🏫 Ethical Hacking | Cyber Security | SecOps | Pentester
+- 🔎 Main interests in Red Teaming, Blue Teaming & Cybersec
+- 🔭 Working with multiple clients assisting with E8 uplifts, security analysis.
+- 🌱 Learning about Penetration testing, Ethical Hacking and high level coding
+- 🌟 Main languages: Python, Powershell, Java
+- 🏴‍☠️ Currently involved in CTF competitions and sysadmin tasks
+- 🚩 Interested in network security, Threat hunting, DevSecOps, HomeLabbing
+- 🎵 Hiphop, Rap, Dance, Trap, Drum&Bass, House
 
-```console
-Coops@github:~$ sudo echo "* * * * * /usr/local/bin/hacking" >> /tmp/crontab$$
-```
-
-![[sudo] Password for Coops: ASCII smoke drifts above a skull-marked barrel](assets/smoke.gif)
+</details>
 
 ![Coops GitHub stats](https://github-readme-stats.vercel.app/api?username=dcooper94&show_icons=true&theme=transparent)
 
