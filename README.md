@@ -1,8 +1,8 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/welcome-narrow.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/welcome-wide.png">
-  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/welcome-narrow.gif">
-  <img width="100%" src="./assets/welcome-wide.gif" alt="The welcome command reveals terminal artwork">
+  <source media="(max-width: 945px)" srcset="https://raw.githubusercontent.com/dcooper94/dcooper94/main/assets/welcome-reveal-narrow.gif">
+  <img width="100%" src="./assets/welcome-reveal-wide.gif" alt="The terminal types the welcome message, then reveals the hacker artwork">
 </picture>
 
 <picture>
